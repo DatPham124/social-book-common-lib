@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: common-lib
+Version: 0.1.0
+Summary: Common authentication library for microservices
+Author-email: Your Name <you@example.com>
+Requires-Dist: fastapi
+Requires-Dist: sqlmodel
+Requires-Dist: pyjwt
+Requires-Dist: passlib[bcrypt]
